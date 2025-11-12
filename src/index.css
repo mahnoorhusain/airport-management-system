@@ -1,0 +1,118 @@
+:root {
+  /* Primary Colors */
+  --primary-blue: #1E90FF;
+  --primary-dark: #2F2F2F;
+  --primary-gray: #F5F5F5;
+  --accent-orange: #FFA500;
+  --accent-teal: #00CED1;
+
+  /* Text Colors */
+  --text-dark: #2F2F2F;
+  --text-light: #FFFFFF;
+
+  /* Font */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--primary-gray);
+  color: var(--text-dark);
+  text-align: center;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-teal);
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: var(--primary-dark);
+  margin: 0.5em 0;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--primary-blue);
+  color: var(--text-light);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0.5em;
+}
+button:hover {
+  background-color: var(--accent-teal);
+  border-color: var(--primary-dark);
+}
+
+/* Cards */
+.card {
+  background-color: #FFFFFF;
+  padding: 2em;
+  margin: 1em auto;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.navbar.navbar-dark, 
+.navbar.navbar-light {
+  background-color: #2F2F2F !important; /* use !important to override Bootstrap */
+  color: var(--text-light);
+}
+
+.navbar.navbar-dark .nav-link, 
+.navbar.navbar-light .nav-link {
+  color: var(--text-light);
+}
+
+.navbar.navbar-dark .nav-link:hover, 
+.navbar.navbar-light .nav-link:hover {
+  color: var(--primary-blue);
+}
+
+
+/* Logo */
+.logo {
+  height: 60px;
+  transition: filter 0.3s;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 8px var(--primary-blue));
+}
+
+/* Footer (if any) */
+footer {
+  background-color: var(--primary-dark);
+  color: var(--text-light);
+  padding: 1em;
+  margin-top: 2em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 1em;
+    margin: 1em;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+}

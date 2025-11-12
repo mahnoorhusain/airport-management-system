@@ -1,0 +1,12 @@
+import { useContext } from "react";
+import TicketContext from "../context/TicketContext";
+
+const useTickets = () => {
+  const context = useContext(TicketContext);
+  if (!context) {
+    throw new Error("useTickets must be used within a TicketProvider");
+  }
+  return context;
+};
+
+export default useTickets;
